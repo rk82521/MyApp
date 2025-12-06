@@ -1,0 +1,18 @@
+export default {
+  welcome: "Welcome",
+  login: "Login",
+  logout: "Logout",
+  email: "Email",
+  password: "Password",
+  signIn: "Sign In",
+  profile: "Profile",
+  name: "Name",
+  language: "Language",
+  changeLang: "Change Language",
+  favorites: "Favorites",
+  history: "History",
+  amountPlaceholder: "Enter Amount",
+  convert: "Convert",
+  saved: "Saved",
+  invalidCredentials: "Enter email and password",
+};

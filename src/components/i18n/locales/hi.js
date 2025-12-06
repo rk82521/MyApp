@@ -1,0 +1,18 @@
+export default {
+  welcome: "स्वागत है",
+  login: "लॉगिन",
+  logout: "लॉग आउट",
+  email: "ईमेल",
+  password: "पासवर्ड",
+  signIn: "साइन इन",
+  profile: "प्रोफ़ाइल",
+  name: "नाम",
+  language: "भाषा",
+  changeLang: "भाषा बदलें",
+  favorites: "पसंदीदा",
+  history: "इतिहास",
+  amountPlaceholder: "राशि दर्ज करें",
+  convert: "बदलें",
+  saved: "सहेजा गया",
+  invalidCredentials: "कृपया ईमेल और पासवर्ड दर्ज करें",
+};
